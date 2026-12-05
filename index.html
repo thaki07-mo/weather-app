@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Main Weather Card -->
+  <main class="weather-card">
+    <div class="search-box">
+      <input
+        type="text"
+        id="city-input"
+        placeholder="Enter city name (e.g., Colombo)"
+        autocomplete="off"
+      />
+      <button id="search-btn" type="button">Search</button>
+    </div>
+
+    <p id="error-message" class="error hidden">
+      City not found. Please enter a valid city name.
+    </p>
+
+    <section id="weather-info" class="weather-info hidden">
+      <h2 id="city-name">Colombo</h2>
+
+      <div class="temp-box">
+        <img id="weather-icon" src="" alt="Weather Icon" />
+        <h1 id="temperature">30°C</h1>
+      </div>
+
+      <p id="description">Clear Sky</p>
+
+      <div class="details">
+        <div class="detail-item">
+          <span class="label">Humidity</span>
+          <span id="humidity" class="value">75%</span>
+        </div>
+        <div class="detail-item">
+          <span class="label">Wind Speed</span>
+          <span id="wind-speed" class="value">12 km/h</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- AI Weather Assistant Floating Button -->
+  <button id="ai-toggle-btn" class="ai-toggle-btn" type="button">
+    Ask AI ✦︎<i> About Weather </i>
+  </button>
+
+  <!-- AI Weather Assistant Chat Panel -->
+  <aside id="ai-chat-panel" class="ai-chat-panel hidden">
+    <div class="ai-header">
+      <span>Weather AI Assistant</span>
+      <button id="ai-close-btn" type="button" aria-label="Close chat">✕</button>
+    </div>
+
+    <div id="ai-messages" class="ai-messages">
+      <div class="ai-msg bot-msg">
+        Hi! Search a city first and ask me about outfits, travel tips, or today's weather etc.
+      </div>
+    </div>
+
+    <div class="ai-input-area">
+      <input
+        type="text"
+        id="ai-input"
+        placeholder="Ask about this weather..."
+        autocomplete="off"
+      />
+      <button id="ai-send-btn" type="button">Send</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
